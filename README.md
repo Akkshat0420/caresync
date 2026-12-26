@@ -2,6 +2,17 @@
 
 Flutter companion application for clinic staff (**DOCTOR**, **LAB_TECH**, and **PHARMACIST**).
 `ADMIN` and `RECEPTIONIST` workflows remain on the CareSync Next.js web panel.
+https://clinicmanagement-lyart.vercel.app/
+Admin
+email:admin@clinic.in
+password:admin@clinic.in
+
+| Role | Email | Password |
+|---|---|---|
+| Doctor | asdfg@gmail.com | Akku@2004 |
+| Pharmacist | shivampharma@gmail.com | Akku@2004 |
+| Laboratory | surendralab@gmail.com | Akku@2004 |
+
 
 ## Requirements
 
